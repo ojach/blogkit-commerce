@@ -1,4 +1,4 @@
-# OJapp Blog Kit Commerce
+# OJapp Blog Kit Commerce v0.1.0
 
 **商品を売る場所はそのままに、商品を知ってもらう場所を自分で作る。**
 
