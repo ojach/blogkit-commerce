@@ -1,0 +1,19 @@
+{
+  "name": "ojapp-blog-kit-commerce",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "A static storefront and blog engine for external shops.",
+  "scripts": {
+    "build": "node scripts/build.js",
+    "deploy": "npx wrangler deploy"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "dependencies": {
+    "marked": "^17.0.5",
+    "sharp": "^0.35.4",
+    "shiki": "^4.5.0"
+  }
+}

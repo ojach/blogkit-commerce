@@ -1,0 +1,19 @@
+{
+  "title": "My Shop",
+  "description": "",
+  "url": "https://example.com/",
+  "author": "",
+  "brand_color": "#187a68",
+  "icon": "",
+  "author_image": "",
+  "language": "ja-JP",
+  "features": {
+    "article_summary": true,
+    "article_pwa_icons": false
+  },
+  "commerce": {
+    "headline": "",
+    "description": "",
+    "hero_image": ""
+  }
+}

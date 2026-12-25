@@ -1,0 +1,8 @@
+<main class="page">
+  <div class="intro"><h1>{{introTitle}}</h1><p class="muted">{{introDescription}}</p></div>
+  <label for="article-search">{{searchLabel}}</label>
+  <input id="article-search" class="search" type="search" placeholder="{{searchPlaceholder}}" data-no-results="{{noResults}}" data-index-url="{{searchIndexUrl}}" data-search>
+  <ul class="article-list" data-results>{{articleCards}}</ul>
+  {{pagination}}
+</main>
+<script src="{{searchScriptUrl}}" defer></script>
