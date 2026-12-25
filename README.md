@@ -2,6 +2,10 @@
 
 通常版Blog Kitとは独立した実証用派生版。BASEの商品データを静的なサイトに変換し、購入手続きはBASEに任せます。
 
+[![Deploy to Cloudflare](https://deploy.workers.cloudflare.com/button)](https://deploy.workers.cloudflare.com/?url=https://github.com/ojach/blogkit-commerce)
+
+[View Live Demo](https://blogkit.ojapp.app/jach/)
+
 ## ローカルテスト
 
 Node.js 20以上で、展開したフォルダ内から実行します。
