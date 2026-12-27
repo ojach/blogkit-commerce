@@ -441,6 +441,7 @@ const footerHtmlFor = (language) => {
   return `<footer class="footer"><div class="footer-inner"><div class="footer-brand-row"><a class="footer-brand" href="${esc(withBase(basePath, '/'))}">${esc(site.title)}</a><a class="footer-all-pages-link" href="${esc(withBase(basePath, language === localeKey(site.language || 'ja') ? '/all-pages/' : `/${language}/all-pages/`))}">${language === 'en' ? 'All Pages' : 'ページ一覧'}</a></div>${pageNav}${externalNav}${aboutHtml}${creditHtml}</div></footer>`;
 };
 
+await fs.mkdir(path.join(root, 'content'), { recursive: true });
 const files = (await fs.readdir(path.join(root, 'content'))).filter((file) => file.endsWith('.md'));
 const articles = [];
 for (const file of files) {
